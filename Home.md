@@ -1,0 +1,1 @@
+Welcome to the `fall-2016-core-documents wiki`! We will be using this to create jotters for each week. These will be our notes about what we talk about, and will also include some additional examples and helpful tricks. Please check back often!
