@@ -7,4 +7,4 @@ Each week, we'll post a jotter with some notes about that week's seminars. This 
     * `is.logical(objectName)`
     * `is.atomic(objectName)`
   * `list(vectorList)` - construct lists
-  * ~~`data.frame(atomicVectorList)` - construct a data frame~~ *will cover in Seminar 02**
+  * ~~`data.frame(atomicVectorList)` - construct a data frame~~ *will cover in Seminar 02*
