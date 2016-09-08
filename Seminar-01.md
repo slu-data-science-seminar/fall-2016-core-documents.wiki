@@ -12,6 +12,8 @@ Each week, we'll post a jotter with some notes about that week's seminars. This 
 ## Want to Learn More About Data Science?
 Like the data science venn diagram? It is the work of [Drew Conway](http://drewconway.com/zia/2013/3/26/the-data-science-venn-diagram). His article on the venn diagram also breaks down what is defining about data science as a field.
 
+A great resource for staying current on the direction of data science and learning new tricks is the [Data Elixir](http://dataelixir.com) newsletter. It comes out once a week, and nearly every week contains at least one link to an `R` resource.
+
 ## Names Dropped
 We talked briefly about [Jenny Bryan](http://www.stat.ubc.ca/~jenny/), a stats professor at the University of British Columbia. Her [GitHub page](https://github.com/jennybc) has a ton of useful resources for learning `R` and is highly recommended. She also posted this great tweet yesterday:
 
