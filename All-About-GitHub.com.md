@@ -29,5 +29,7 @@ Public GitHub repositories also contain (typically) at least three core files:
 
   3. A **.gitignore** file - this stops certain types of files from being swept up by GitHub when a user syncs their files with a server. 
 
+Another norm is to write using a [markup language](https://en.wikipedia.org/wiki/Markup_language) known as [Markdown](https://daringfireball.net/projects/markdown/). Markup languages allow users to specify exactly how they want their text to appear when it is parsed and processed by special software. This is different from, say, Microsoft Word, which is known as a "what you see is what you get" or **WYSIWYG** editor, which uses a graphical interface for constructing documents. 
+
 ## Learning More
 GitHub has a [resources page](https://help.github.com/articles/good-resources-for-learning-git-and-github/) with links to websites that are great for helping you learn more about how Git and GitHub work!
