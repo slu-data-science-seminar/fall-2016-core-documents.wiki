@@ -8,3 +8,10 @@ Each week, we'll post a jotter with some notes about that week's seminars. This 
     * `is.atomic(objectName)`
   * `list(vectorList)` - construct lists
   * ~~`data.frame(atomicVectorList)` - construct a data frame~~ *will cover in Seminar 02*
+
+## Want to Learn More About Data Science?
+Like the data science venn diagram? It is the work of [Drew Conway](http://drewconway.com/zia/2013/3/26/the-data-science-venn-diagram). His article on the venn diagram also breaks down what is defining about data science as a field.
+
+## Other Name's Dropped
+We talked briefly about [Jenny Bryan](), a stats professor at the University of British Columbia. Her [GitHub page](https://github.com/jennybc) has a ton of useful resources for learning `R` and is highly recommended. She also posted this great tweet today:
+<blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">Reading code I wrote in 2009 (if not earlier) and I&#39;m in agony. Might cap this off with a quick glance at some high school prom photos.</p>&mdash; Jenny Bryan (@JennyBryan) <a href="https://twitter.com/JennyBryan/status/773301547216220161">September 6, 2016</a></blockquote> <script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
