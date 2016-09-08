@@ -16,5 +16,18 @@ GitHub is an excellent way to backup files for a project since you can "sync" ch
 
 Students can get access to GitHub's paid services for free, however, by signing up for a [free student account](https://education.github.com). This will give you access to private repositories for as long as you are a student.
 
+## GitHub Repositories
+Users of GitHub adhere to a couple of norms with their repositories that are worth knowing about. Repositories cannot have spaces in their names (much like objects in `R`), so the naming conventions that were discussed in Seminar 01 all apply to GitHub as well!
+
+Public GitHub repositories also contain (typically) at least three core files:
+  1. A **license** file - since the data is out there for public consumption, it is important to think about how that data is licensed. The norm among GitHub users has been to use open source licenses, which let others edit and adapt your work. There are a range of [licenses](http://choosealicense.com) that are commonly used on GitHub. The SLU DSS uses two licenses:
+
+    * For code, our work is licensed with the [MIT License](http://choosealicense.com/licenses/mit/), which is one of the most open and permissive open source licenses out there. It gives others (including you!) the right to adapt, edit, and even commercialize the code you download from us. 
+    * All of our written work is licensed using the [Creative Commons Attribution 4.0 License](http://choosealicense.com/licenses/cc-by-4.0/), which again gives others the right to adapted, edit, and commercialize our work so long as we are given attribution for producing the original documents.
+
+  2. A **README** file - this describes the purpose and content of the project.
+
+  3. A **.gitignore** file - this stops certain types of files from being swept up by GitHub when a user syncs their files with a server. 
+
 ## Learning More
 GitHub has a [resources page](https://help.github.com/articles/good-resources-for-learning-git-and-github/) with links to websites that are great for helping you learn more about how Git and GitHub work!
