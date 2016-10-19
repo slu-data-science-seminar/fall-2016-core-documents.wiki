@@ -33,12 +33,27 @@ One of the most portable forms of data is the `.csv` file. It has some drawbacks
 read.csv("fileName.csv")
 ```
 
+To make these data into a dataframe (the primary way we interact with data in `R`), you need to assign these data to an object:
+
+```r
+dataFrame <- read.csv("fileName.csv")
+```
+
+### Base `R` Plots
+Basic `R` offers a number of different types of plots that you can make quickly and easily:
+
+	- `hist(df$objectName)` - histogram (where object is continuous)
+	- plot(df$objectName) - bar char (where object is a factor)
+	- plot(df$objectName) - scatter plot of object against index
+	- plot(df$objectName1, df$objectName2) - scatter plot (where both objects are continuous)
+	- plot($objectName1, df$objectName2) - box plots (where one object is continuous and one is a factor)
+
 ### Quick Plot
 `ggplot2` offers a set of easy to use plots called "quick plots":
 
-  - `qplot(df$objectName)` - bar chart
-  - `qplot(df$objectName, binwidth=50)` - histogram
-  - `qplot(df$objectName, binwidth=75)` - histogram
-  - `qplot(df$objectName,df$objectName)` - scatterplot
+  - `qplot(df$objectName)` - bar chart (where object is a factor)
+  - `qplot(df$objectName, binwidth=50)` - histogram (where object is continuous)
+  - `qplot(df$objectName, binwidth=75)` - histogram (where object is continuous)
+  - `qplot(df$objectName1, df$objectName2)` - scatterplot (where both objects are continuous)
 
 Remember to replace `df` with your data frame's name and `objectName` with the variable you want to graph.
