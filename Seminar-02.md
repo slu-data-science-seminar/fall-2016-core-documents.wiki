@@ -41,12 +41,11 @@ dataFrame <- read.csv("fileName.csv")
 
 ### Base `R` Plots
 Basic `R` offers a number of different types of plots that you can make quickly and easily:
-
-	- `hist(df$objectName)` - histogram (where object is continuous)
-	- plot(df$objectName) - bar char (where object is a factor)
-	- plot(df$objectName) - scatter plot of object against index
-	- plot(df$objectName1, df$objectName2) - scatter plot (where both objects are continuous)
-	- plot($objectName1, df$objectName2) - box plots (where one object is continuous and one is a factor)
+  - `hist(df$objectName)` - histogram (where object is continuous)
+  - `plot(df$objectName)` - bar char (where object is a factor)
+  - `plot(df$objectName)` - scatter plot of object against index
+  - `plot(df$objectName1, df$objectName2)` - scatter plot (where both objects are continuous)
+  - `plot($objectName1, df$objectName2)` - box plots (where one object is continuous and one is a factor)
 
 ### Quick Plot
 `ggplot2` offers a set of easy to use plots called "quick plots":
