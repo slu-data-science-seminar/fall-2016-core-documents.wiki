@@ -27,7 +27,7 @@ setwd("/Users/jdoe/Desktop")
 This will work on a computer running macOS. On a Windows computer, you would need to begin with the drive letter (e.g. `C:\`).
 
 Alternatively, you can use RStudio's GUI to set the working directory:
-![fig1]()
+![fig1](https://raw.githubusercontent.com/slu-data-science-seminar/fall-2016-core-documents/master/images/fig1.png)
 
 ### Opening CSV Files 
 One of the most portable forms of data is the `.csv` file. It has some drawbacks, but it can be opened by many different types of applications across a wide variety of operating systems. To open data saved in a `.csv` file, use the `read.csv(fileName)` command:
