@@ -20,7 +20,9 @@ If you have data that are *character* or *string* data in another stats package,
 df <- read.csv("clinicData.csv", stringsAsFactors = TRUE)
 ```
 
-If you do not specify the `stringsAsFactors` option at all, `R` will assume that you want strings imported as factor data. You can set it to `FALSE` if you want string data imported as strings rather than factors.
+If you do not specify the `stringsAsFactors` option at all, `R` will assume that you want strings imported as factor data. 
+
+You can also set it to `FALSE` if you want string data imported as strings rather than factors:
 
 ```r
 df <- read.csv("clinicData.csv", stringsAsFactors = FALSE)
