@@ -45,3 +45,9 @@ If you want to confirm that data are integer, you can use the `is.integer(object
 [1] TRUE
 ```
 
+If these data were *not* integer data, the output will read `FALSE`. You can see this if you use the `is.integer(objectName)` command on the variable `site`, which contains character/string data:
+
+```r
+> is.integer(df$site)
+[1] FALSE
+```
