@@ -33,7 +33,8 @@ This is a "one size fits all" solution that is often not satisfying. You may nee
 ### Working with Numeric Data
 Two variables, `condition` and `gender`, are imported as integer data (i.e. they contain only whole numbers like '1' and '2'). You can see this by looking in the **Environment** tab:
 ![fig2](https://raw.githubusercontent.com/slu-data-science-seminar/fall-2016-core-documents/master/images/fig2.png)
-The **int** next to both of those variables in the data frame.
+
+The **int** next to both of those variables in the data frame indicates that these variabiles are stored as integers.
 
 If you want to confirm that data are integer, you can use the `is.integer(objectName)` command:
 
