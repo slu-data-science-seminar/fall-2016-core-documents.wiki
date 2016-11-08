@@ -16,3 +16,11 @@ df <- read.csv("gapminderCollapsed.csv", stringsAsFactors = TRUE)
 ```
 
 If you do not specify the `stringsAsFactors` option at all, `R` will assume that you want strings imported as factor data. You can set it to `FALSE` if you want string data imported as strings rather than factors.
+
+```r
+df <- read.csv("gapminderCollapsed.csv", stringsAsFactors = FALSE)
+```
+
+This is a "one size fits all" solution that is often not satisfying. For instance, I may have a dataset with ID numbers that containg leadering zeros (i.e. "001", "002", and so-on). If use `stringsAsFactors = TRUE`, these will be converted to numeric values.
+
+The best approach 
