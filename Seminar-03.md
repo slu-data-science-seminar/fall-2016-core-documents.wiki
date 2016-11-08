@@ -35,9 +35,12 @@ Two variables, `condition` and `gender`, are imported as integer data (i.e. they
 ![fig2](https://raw.githubusercontent.com/slu-data-science-seminar/fall-2016-core-documents/master/images/fig2.png)
 The **int** next to both of those variables in the data frame.
 
-If you want to confirm that data are integer, you can use the `is.numeric(objName)` command:
+If you want to confirm that data are integer, you can use the `is.integer(objectName)` command:
 
 ```r
-> is.numeric(df$condition)
-[1] TRUEis.numeric(df$condition)
+> is.integer(df$condition)
+[1] TRUE
+> is.integer(df$gender)
+[1] TRUE
 ```
+
