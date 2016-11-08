@@ -10,7 +10,7 @@ df <- read.csv("gapminderCollapsed.csv")
 ## Common Issues with Importing Data
 A number of you who brought data had some issues with getting it up and running in RStudio. Nicole, one of the seminar participants, was kind enough to share her data with us. We added a string variable to her original data and dropped some of the variables to make it easier to work with. These data and a replication file can be found in the [`fall-2016-seminar-03`](https://github.com/slu-data-science-seminar/fall-2016-seminar-03) repository in the `cleaningData` directory.
 
-## The Tidyverse
+### The Tidyverse
 The `ggplot2` package is part of [Hadley Wickham's](http://hadley.nz) [`tidyverse`](https://blog.rstudio.org/2016/09/15/tidyverse-1-0-0/). This is a group of packages designed to ease data manipulation and visualization in `R`. You can install all of these at once using `install.packages("tidyverse")` or install them one at a time (i.e. `install.packages("tidyr")`). You will need the `tidyr` and `dplyr` packages for the examples below.
 
 ### Importing Data
