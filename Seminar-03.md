@@ -52,7 +52,7 @@ If these data were *not* integer data, the output will read `FALSE`. You can see
 [1] FALSE
 ```
 
-Similar functions - `is.factor()`, `is.ordered()`, and `is.character()` - can be used to confirm 
+Similar functions - `is.factor()`, `is.ordered()`, and `is.character()` - can be used to confirm various other data formats.
 
 For both `condition` and `gender`, the essential issue is that these are factor (i.e. categorical) variables:
 
