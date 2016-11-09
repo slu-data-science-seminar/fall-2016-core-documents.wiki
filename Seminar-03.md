@@ -52,7 +52,7 @@ If these data were *not* integer data, the output will read `FALSE`. You can see
 [1] FALSE
 ```
 
-Similar functions - `is.factor()`, `is.ordered()`, and `is.character()` - can be used to confirm various other data formats.
+Similar functions - `is.factor()`, `is.ordered()`, `is.logical()`, and `is.character()` - can be used to confirm various other data formats.
 
 ### Working with Categorical Data
 
@@ -104,3 +104,23 @@ df$preAtt2 <- ordered(df$preAtt2,
 ```
 
 The overall process is quite similar to the process for adding value labels to a factor. Levels and labels are assigned using the combine function. As before, both levels and labels must be assigned in identical order.
+
+### Recoding Continuous Variables to Binary
+
+Another common task is taking continuous variables and turning them into binary variables. `R` uses a special data type called a logical vector that contains 'TRUE' and 'FALSE' values. Using the `dplyr` package, it is easy to take a continuous variable and turn it into a logical vector. 
+
+For example, the mean of the variable `baseHeart` is:
+
+```r
+> mean(df$baseHeart)
+[1] 71.95
+```
+
+If we wanted a binary variable that indicated observations where the respondent had a higher than average heartrate, we could do that using the `mutate()` and `ifelse()` functions. `mutate()` is a `dplyr` function for creating new variables. `ifelse()` is a base-`R` function that evaluates a logical condition (one that it is either true or false) and assigns values accordingly. To create a binary variable out of `baseHeart`, we evaluate each observation based on how it compares to the mean heartrate.
+
+```r
+meanBHR <- mean(df$baseHeart)
+df <- mutate(df, highHeart = ifelse(baseHeart > meanBHR, TRUE, FALSE))
+```
+
+The `mean()` function on the first line is used to store the average of the variable `baseHeart`. On the second line, a new variable named `highHeart` is assigned to the data frame. `highHeart` is a logical variable that is 'TRUE' when `baseHeart` is greater than its mean and 'FALSE' when `baseHeart` is less than or equal. Note that `df` appears in the command twice - once on the lefhand side of the assignment (where the *new* variable is placed) and once on the righthand side of the assignment (where the *source* data is). This flexiblity allows data to be mixed from different data frames.
