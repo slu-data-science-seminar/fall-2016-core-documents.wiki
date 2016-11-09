@@ -123,4 +123,23 @@ meanBHR <- mean(df$baseHeart)
 df <- mutate(df, highHeart = ifelse(baseHeart > meanBHR, TRUE, FALSE))
 ```
 
-The `mean()` function on the first line is used to store the average of the variable `baseHeart`. On the second line, a new variable named `highHeart` is assigned to the data frame. `highHeart` is a logical variable that is 'TRUE' when `baseHeart` is greater than its mean and 'FALSE' when `baseHeart` is less than or equal. Note that `df` appears in the command twice - once on the lefhand side of the assignment (where the *new* variable is placed) and once on the righthand side of the assignment (where the *source* data is). This flexiblity allows data to be mixed from different data frames.
+The `mean()` function on the first line is used to store the average of the variable `baseHeart`. On the second line, a new variable named `highHeart` is assigned to the data frame. `highHeart` is a logical variable that is `TRUE` when `baseHeart` is greater than its mean and `FALSE` when `baseHeart` is less than or equal. Note that `df` appears in the command twice - once on the lefhand side of the assignment (where the *new* variable is placed) and once on the righthand side of the assignment (where the *source* data is). This flexiblity allows data to be mixed from different data frames.
+
+### Splitting Un-Tidy Strings
+
+The variable `site` contains character (e.g. string) data. To be useful for graphing and analyses, these data need to be recoded as numeric. One problem with `site` is that it contains two pieces of data, who owns a facility (a state or a private entity) and what the facility itself is (clinc or hospital):
+
+```r
+> table(df$site)
+
+Private Hospital    Public Clinic  Public Hospital 
+              20               20               20 
+```
+
+The `tidyr` package makes splitting these data easy since they are very clean and uniformally structured using the `separate()` function:
+
+```r
+df <- separate(df, site, c("type", "facility"), sep = " ", remove = FALSE)
+```
+
+Two new variables - `type` and `facility` - are assigned to the data frame. The function splits the existing variable `site` at the space - this is defined by `sep = " "`. Everything to the left of the space is assigned to `type`. Everything to the right of the space is assigned to `facility`. This assignment occurs (once again!) by using the combine function (`c()`). We retain the original variable `site` with `remove = FALSE`. If you do not want the original variable `site`, you can switch that option to `TRUE`. 
