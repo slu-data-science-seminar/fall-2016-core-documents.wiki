@@ -28,7 +28,7 @@ You can also set it to `FALSE` if you want string data imported as strings rathe
 df <- read.csv("clinicData.csv", stringsAsFactors = FALSE)
 ```
 
-This is a "one size fits all" solution that is often not satisfying. You may need to retain some string data while work with other string data once it is converted to numeric values. We recommend always setting `stringsAsFactors = FALSE`, and then recoding variables from string to numeric as needed. 
+This is a "one size fits all" solution that is often not very satisfying. You may need to retain some string data while work with other string data once it is converted to numeric values. We recommend always setting `stringsAsFactors = FALSE`, and then recoding variables from string to numeric as needed. 
 
 ### Working with Numeric Data
 Two variables, `condition` and `gender`, are imported as integer data (i.e. they contain only whole numbers like '1' and '2'). You can see this by looking in the **Environment** tab:
@@ -36,7 +36,7 @@ Two variables, `condition` and `gender`, are imported as integer data (i.e. they
 
 The **int** next to both of those variables in the data frame indicates that these variabiles are stored as integers.
 
-If you want to confirm that data are integer, you can use the `is.integer(objectName)` command:
+If you want to confirm that data are integer, you can use the `is.integer()` function:
 
 ```r
 > is.integer(df$condition)
@@ -45,9 +45,44 @@ If you want to confirm that data are integer, you can use the `is.integer(object
 [1] TRUE
 ```
 
-If these data were *not* integer data, the output will read `FALSE`. You can see this if you use the `is.integer(objectName)` command on the variable `site`, which contains character/string data:
+If these data were *not* integer data, the output will read `FALSE`. You can see this if you use the `is.integer()` function on the variable `site`, which contains character/string data:
 
 ```r
 > is.integer(df$site)
 [1] FALSE
 ```
+
+Similar functions - `is.factor()`, `is.ordered()`, and `is.character()` - can be used to confirm 
+
+For both `condition` and `gender`, the essential issue is that these are factor (i.e. categorical) variables:
+
+```r
+> table(df$condition)
+
+ 1  2 
+30 30 
+> table(df$gender)
+
+ 1  2 
+30 30
+```
+
+Without properly coding these as factors, we will have trouble graphing them with `ggplot2`. A quick-and-dirty way to convert these integers to factors is to use the `as.factor()` function:
+
+```r
+df$condition <- as.factor(df$condition)
+```
+
+This will properly encode `condition` but it won't change the variable otherwise. Note that you must reassign the factored version of `condition` to itself. Changing the left side of this command would allow you to assigned the factored data to a new object. Just as in the table output above, the variable still appears without any value labels. 
+
+Adding value labels is a more complicated task. Instead of using `as.factor`, you use the `factor` function. This gives you some additional control over the levels (i.e. values) as well as the label text:
+
+```r
+df$gender <- factor(df$gender, 
+                    levels = c(1,2), 
+                    labels = c("male", "female"))
+```
+
+Note that both the levels and labels are assigned using the combine function - `c()`. This is used widely throughout `R` when working with a number of different values.
+
+
