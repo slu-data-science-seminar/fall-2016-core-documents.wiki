@@ -155,3 +155,10 @@ We now have two appropriately structured factor variables that represent whether
 
 ### Recoding String Variables to Binary
 
+The last example included in the script is collapsing the `site` variable into a single, binary measure that represents one of the three sites. We've selected 'PRIVATE HOSPITAL' for this example. As we did in the heart reate example above, we'll use the `dplyr` package's `mutate()` function along with an `ifelse()`.
+
+```r
+df <- mutate(df, pvtHosp = ifelse(site == "Private Hospital", TRUE, FALSE))
+```
+
+This command assigns a new variable named `pvtHosp` to the data frame. This variable is coded `TRUE` if the observation is a private hospital and `FALSE` if it is another facility. 
