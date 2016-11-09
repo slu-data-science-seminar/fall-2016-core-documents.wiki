@@ -142,4 +142,16 @@ The `tidyr` package makes splitting these data easy since they are very clean an
 df <- separate(df, site, c("type", "facility"), sep = " ", remove = FALSE)
 ```
 
-Two new variables - `type` and `facility` - are assigned to the data frame. The function splits the existing variable `site` at the space - this is defined by `sep = " "`. Everything to the left of the space is assigned to `type`. Everything to the right of the space is assigned to `facility`. This assignment occurs (once again!) by using the combine function (`c()`). We retain the original variable `site` with `remove = FALSE`. If you do not want the original variable `site`, you can switch that option to `TRUE`. 
+Two new variables - `type` and `facility` - are assigned to the data frame. The function splits the existing variable `site` at the space - this is defined by `sep = " "`. Everything to the left of the space is assigned to `type`. Everything to the right of the space is assigned to `facility`. This assignment occurs (once again!) by using the combine function (`c()`). We retain the original variable `site` with `remove = FALSE`. If you do not want the original variable `site`, you can switch that option to `TRUE`. Similar to the `mutate()` function above, the data frame is specified on both sides of the assignment to provide you with the maximum amount of flexibility.
+
+The split variables `type` and `facility` both contain character data, so there is a second step that needs to be completed. This involves converting them from character to factor:
+
+```r
+df$type <- as.factor(df$type)
+df$facility <- as.factor(df$facility)
+```
+
+We now have two appropriately structured factor variables that represent whether a facility is public or private, and whether it is a hospital or clinic.
+
+### Recoding String Variables to Binary
+
