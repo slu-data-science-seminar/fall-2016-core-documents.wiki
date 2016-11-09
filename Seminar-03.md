@@ -54,6 +54,8 @@ If these data were *not* integer data, the output will read `FALSE`. You can see
 
 Similar functions - `is.factor()`, `is.ordered()`, and `is.character()` - can be used to confirm various other data formats.
 
+### Working with Categorical Data
+
 For both `condition` and `gender`, the essential issue is that these are factor (i.e. categorical) variables:
 
 ```r
@@ -83,6 +85,22 @@ df$gender <- factor(df$gender,
                     labels = c("male", "female"))
 ```
 
-Note that both the levels and labels are assigned using the combine function - `c()`. This is used widely throughout `R` when working with a number of different values.
+Note that both the levels and labels are assigned using the combine function - `c()`. This is used widely throughout `R` when working with a number of different values. Both the levels and labels must specified in identical order. 
 
+### Working with Ordinal Data
 
+A similar process, with slightly altered functions, can be used to work with data that are ordinal. Two variables, `preAtt1` and `preAtt2`, are imported as integer data. The `as.ordered()` function can be used to quickly re-encode an interger as an ordered factor (i.e. ordinal) variable:
+
+```r
+df$preAtt1 <- as.ordered(df$preAtt1)
+```
+
+As with factors, there is a more involved process for associating value labels with different levels in an ordered factor variable with the `ordered()` function:
+
+```r
+df$preAtt2 <- ordered(df$preAtt2, 
+                        levels = c(1,2,3,4), 
+                        labels = c("none", "low", "moderate", "high"))
+```
+
+The overall process is quite similar to the process for adding value labels to a factor. Levels and labels are assigned using the combine function. As before, both levels and labels must be assigned in identical order.
