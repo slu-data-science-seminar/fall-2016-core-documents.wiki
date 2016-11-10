@@ -7,3 +7,5 @@ library(ggplot2)
 ggplot(mpg, aes(class,hwy)) +
   geom_boxplot()
 ```
+
+![fig3](https://raw.githubusercontent.com/slu-data-science-seminar/fall-2016-core-documents/master/images/fig3.png)
