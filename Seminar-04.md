@@ -35,9 +35,9 @@ This process:
   1. takes the `mpg` data, then
   2. groups it by type of car (`class`), then
   3. identifiers outliers and stores only their values, then
-  4a. creates a plot based on the variables `class` and `hwy`, that has 
-  4b. a layer based on a boxplot geom, and
-  4c. a layer based on a text geom using the outlier text defined in step 3.
+  4. creates a plot based on the variables `class` and `hwy`, that has 
+  5. a layer based on a boxplot geom, and
+  6. a layer based on a text geom using the outlier text defined in step 3.
 
 Each time we say "then" above, we insert a pipe to nest our functions together into a single "recipie".
 
