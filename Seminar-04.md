@@ -41,6 +41,8 @@ This process:
 
 Each time we say "then" above, we insert a pipe to nest our functions together into a single "recipie".
 
+Note that in the `ggplot` call, we *do not* specifiy the data frame's name. Instead, since the data is defined in the first step, we simply place a period where the data frame name's would be.
+
 Executing both of these steps will create this plot:
 
 ![fig4](https://raw.githubusercontent.com/slu-data-science-seminar/fall-2016-core-documents/master/images/fig4.png)
